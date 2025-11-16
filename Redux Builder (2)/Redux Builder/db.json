@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "88da",
+      "name": "hetvi",
+      "age": "20",
+      "city": "rajkot",
+      "subject": "react",
+      "gender": "Male"
+    }
+  ]
+}
